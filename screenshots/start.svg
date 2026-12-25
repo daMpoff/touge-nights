@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-labelledby="name">
+  <title id="name">Touge Nights — играть в браузере</title>
+  <rect width="1200" height="144" fill="#0b0d1b"/>
+  <path fill="#191c31" d="M804 0h8l-50 144h-8zm19 0h20l-50 144h-20zm32 0h345v144H805z"/>
+  <defs>
+    <path id="t" d="M0 0h48v16H34v60H14V16H0z"/>
+    <path id="g" d="M26 0C9 0 1 7 1 24v30c0 16 7 23 23 23 6 0 11-2 14-7l2 6h13V35H27v13h7v8c0 5-2 7-7 7-4 0-6-2-6-7V21c0-5 2-7 6-7s6 2 6 7v6h20v-4C53 7 45 0 26 0z"/>
+    <g id="touge" fill-rule="evenodd">
+      <use href="#t"/>
+      <path d="M77 0Q51 0 51 24v29q0 24 26 24t26-24V24Q103 0 77 0Zm0 14q6 0 6 7v35q0 7-6 7t-6-7V21q0-7 6-7Z"/>
+      <path d="M109 0h20v55q0 8 6 8t6-8V0h20v53q0 24-26 24t-26-24z"/>
+      <use href="#g" x="166"/>
+      <path d="M226 0h44v15h-24v15h20v15h-20v16h24v15h-44z"/>
+    </g>
+    <g id="nights">
+      <path d="M0 76V0h17l17 37V0h18v76H35L18 39v37zM59 0h20v76H59z"/>
+      <use href="#g" x="84"/>
+      <path d="M144 0h20v29h13V0h20v76h-20V45h-13v31h-20z"/>
+      <use href="#t" x="202"/>
+      <path d="M302 23h-18q-1-10-7-10-5 0-5 5c0 9 31 16 31 38q0 21-24 21-26 0-27-26h19q1 12 8 12 5 0 5-6c0-10-31-17-31-37Q253 0 277 0q25 0 25 23Z"/>
+    </g>
+  </defs>
+  <g transform="translate(49 34) skewX(-11)">
+    <path fill="#ff3859" d="M0 0h12v76H0zm20 0h17v76H20zm25 0h22v76H45z"/>
+    <use href="#touge" x="88" y="2" fill="#18c6ec"/>
+    <use href="#touge" x="91" fill="#fffdf3"/>
+    <use href="#nights" x="383" y="4" fill="#751331"/>
+    <use href="#nights" x="381" fill="#ff3859"/>
+  </g>
+  <path fill="#ff5671" d="M878 24h296l-34 96H844z"/>
+  <g transform="translate(909 50) skewX(-8)" fill="#0b0d1b" fill-rule="evenodd">
+    <path d="M0 0h9v24L19 0h9v44h-9V20L9 44H0zM34 0h23v9H44v35H34zM61 0h16q12 0 12 12v4q0 12-12 12h-6v16H61zm10 8v12h4q4 0 4-4v-4q0-4-4-4zM90 44 99 0h13l9 44h-10l-1.5-8h-8l-1.5 8zm12.5-16h6l-3-18zM120 0h27v9h-8v35h-11V9h-8zM151 0h10v16h6q12 0 12 12v4q0 12-12 12h-16zm10 24v12h4q4 0 4-4v-4q0-4-4-4z"/>
+    <path d="m197 5 17 17-17 17m18-34 17 17-17 17" stroke="#0b0d1b" fill="none" stroke-width="7"/>
+  </g>
+</svg>
